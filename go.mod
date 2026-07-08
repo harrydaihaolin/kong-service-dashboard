@@ -1,6 +1,6 @@
 module github.com/harrydaihaolin/kong-service-dashboard
 
-go 1.23.4
+go 1.24.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
@@ -23,9 +23,9 @@ require (
 	github.com/lib/pq v1.10.9 // indirect
 	github.com/stretchr/testify v1.10.0
 	go.uber.org/atomic v1.7.0 // indirect
-	golang.org/x/crypto v0.29.0 // indirect
-	golang.org/x/sync v0.10.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
+	golang.org/x/sync v0.18.0 // indirect
+	golang.org/x/text v0.31.0 // indirect
 	gorm.io/driver/postgres v1.5.11
 	gorm.io/gorm v1.25.12
 )
